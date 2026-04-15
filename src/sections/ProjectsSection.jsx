@@ -8,9 +8,9 @@ const PROJECTS = [
   {
     id: 1, category: 'web', featured: true,
     emoji: '🚛', color: '#3b82f6',
-    title: 'Shifter Online',
-    url: 'shifter.online',
-    liveUrl: 'https://shifter.online',
+    title: 'Shifters Online',
+    url: 'shifters.online',
+    liveUrl: 'https://shifters.online',
     github: 'https://github.com/aminsheikh72',
     desc: 'Full-stack logistics & Transportation platform. that enables users to book truck loads securely through a KYC-based verification system. Users can register as transporters, add loads, and manage bookings, ensuring that only verified users participate in the ecosystem for enhanced trust and reliability.',
     stack: ['React','Node.js','Express','MongoDB','Tailwind CSS','REST APIs',"Rtk Query"],
