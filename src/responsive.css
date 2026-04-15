@@ -1,0 +1,306 @@
+/*  ============================================================
+    RESPONSIVE STYLES — Mobile-first
+    Breakpoints:
+      sm  → max-width: 480px   (small phones)
+      md  → max-width: 768px   (phones + small tablets)
+      lg  → max-width: 1024px  (tablets)
+    ============================================================ */
+
+/* ═══════════════════════════════════════════════════════════
+   GLOBAL / SHARED
+═══════════════════════════════════════════════════════════ */
+
+/* Disable custom cursor & fix body cursor on touch */
+@media (hover: none) and (pointer: coarse) {
+  body {
+    cursor: auto;
+  }
+  .cursor,
+  .cursor-ring {
+    display: none !important;
+  }
+  .btn,
+  .filter,
+  .social-btn,
+  .nav-link,
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Section padding reduction on mobile */
+@media (max-width: 768px) {
+  .section {
+    padding: 4.5rem 0 !important;
+  }
+  .wrap {
+    padding: 0 1.1rem !important;
+  }
+}
+@media (max-width: 480px) {
+  .section {
+    padding: 3.5rem 0 !important;
+  }
+  .wrap {
+    padding: 0 0.9rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVBAR
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .nav {
+    padding: 1rem 0 !important;
+  }
+  .nav.scrolled {
+    padding: 0.7rem 0 !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   HERO SECTION
+═══════════════════════════════════════════════════════════ */
+
+/* On tablet/mobile — stack vertically, profile ki top pe, text neeche */
+@media (max-width: 900px) {
+  #hero .wrap > div {
+    flex-direction: column-reverse !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 2.5rem !important;
+    padding-top: 5.5rem !important; /* navbar clear karne ke liye */
+    padding-bottom: 3rem !important;
+  }
+  #hero .wrap > div > div:first-child {
+    align-items: center !important;
+  }
+  /* Center CTA buttons */
+  #hero .wrap > div > div:first-child > div:last-child {
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Profile picture — smaller so it doesn't dominate */
+  .profile-wrap {
+    width: 200px !important;
+    height: 200px !important;
+  }
+  .profile-badge {
+    bottom: 4px !important;
+    right: -8px !important;
+    padding: 6px 10px !important;
+  }
+  .profile-badge .num {
+    font-size: 1rem !important;
+  }
+  /* CTA buttons — full width on mobile */
+  #hero .btn {
+    flex: 1 1 140px;
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-wrap {
+    width: 160px !important;
+    height: 160px !important;
+  }
+  #hero .wrap > div {
+    padding-top: 6rem !important; /* slightly more for very small phones */
+    gap: 2rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   ABOUT SECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  /* Grid → single column */
+  #about .wrap > div:last-child {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+  /* on tablet the x-animation would look weird stacked; reset */
+}
+
+@media (max-width: 768px) {
+  /* Stats grid: 2 cols always */
+  #about [style*="grid-template-columns:'1fr 1fr'"],
+  #about [style*="gridTemplateColumns:'1fr 1fr'"] {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.75rem !important;
+  }
+  .stat-num {
+    font-size: 2.2rem !important;
+  }
+  .stat-label {
+    font-size: 0.72rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Smaller avatar in About card */
+  #about [style*="width:'80px'"] {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  #about .card {
+    padding: 1.5rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SKILLS SECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Smaller skill cards on mobile */
+  .skill-card {
+    padding: 1rem 0.5rem !important;
+    border-radius: 12px !important;
+  }
+  .skill-icon-wrap {
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 10px !important;
+  }
+  .skill-name {
+    font-size: 0.7rem !important;
+  }
+
+  /* More columns — tighter grid */
+  #skills [style*="minmax(120px"] {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)) !important;
+    gap: 8px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #skills [style*="minmax(120px"] {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 6px !important;
+  }
+  .skill-icon-wrap {
+    width: 34px !important;
+    height: 34px !important;
+  }
+  .skill-name {
+    font-size: 0.62rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   EXPERIENCE SECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Reduce timeline gutter */
+  #experience [style*="gap:'2rem'"] {
+    gap: 1rem !important;
+  }
+  /* Timeline dot + line — smaller */
+  .timeline-dot {
+    width: 12px !important;
+    height: 12px !important;
+    margin-top: 6px !important;
+  }
+  /* Full-width experience card */
+  #experience .card {
+    padding: 1.5rem !important;
+  }
+  /* Header of experience entry — stack */
+  #experience [style*="justifyContent:'space-between'"] {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+  /* Project items horizontal slide → no offset on mobile */
+  #experience a[style*="marginBottom:'1rem'"] {
+    padding: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Hide timeline column, just show cards */
+  #experience [style*="display:'flex'"] > div:first-child {
+    display: none !important;
+  }
+  #experience [style*="paddingBottom:'3rem'"] {
+    padding-bottom: 2rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PROJECTS SECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  #projects [style*="minmax(340px"] {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  #projects [style*="minmax(340px"],
+  #projects [style*="minmax(280px"] {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  .proj-thumb {
+    height: 160px !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   CONTACT SECTION
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  /* Stack contact info + form */
+  #contact [style*="grid-template-columns:'1fr 1.6fr'"],
+  #contact [style*="gridTemplateColumns:'1fr 1.6fr'"] {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Contact form name+email: 2-col → 1-col */
+  #contact form > div[style*="grid-template-columns:'1fr 1fr'"],
+  #contact form > div[style*="gridTemplateColumns:'1fr 1fr'"] {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem !important;
+  }
+  #contact .card {
+    padding: 1.5rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  footer [style*="justifyContent:'space-between'"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1.5rem !important;
+    text-align: left !important;
+  }
+  footer ul {
+    gap: 1rem !important;
+    flex-wrap: wrap !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TYPOGRAPHY — clamp safety net
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+  h2 {
+    font-size: 1.75rem !important;
+  }
+  h3 {
+    font-size: 1.15rem !important;
+  }
+  .label {
+    font-size: 0.65rem !important;
+  }
+}
