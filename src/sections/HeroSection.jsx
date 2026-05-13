@@ -122,7 +122,7 @@ const HeroSection = memo(function HeroSection() {
             <div ref={ref(0)} style={{ opacity: 0, marginBottom: "2rem" }}>
               <div className="badge-live">
                 <span className="dot" />
-                Available for opportunities
+                Currently at Aimfortech LLP
               </div>
             </div>
 
@@ -179,7 +179,7 @@ const HeroSection = memo(function HeroSection() {
                 <strong style={{ color: "var(--head)", fontWeight: 600 }}>
                   scalable web &amp; mobile apps
                 </strong>{" "}
-                with modern tech. 6+ months of real-world internship experience,
+                with modern tech. 1 year of real-world experience,
                 delivering production-grade projects used by thousands.
               </p>
             </div>
@@ -219,8 +219,8 @@ const HeroSection = memo(function HeroSection() {
                 />
               </div>
               <div className="profile-badge">
-                <span className="num">6+</span>
-                <span style={{ fontSize: "0.65rem", opacity: 0.9 }}>Months XP</span>
+                <span className="num">1</span>
+                <span style={{ fontSize: "0.65rem", opacity: 0.9 }}>Year XP</span>
               </div>
             </div>
           </div>

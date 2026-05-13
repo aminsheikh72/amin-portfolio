@@ -6,7 +6,7 @@ import profileImg from '../assets/profile.png'
 gsap.registerPlugin(ScrollTrigger)
 
 const STATS = [
-  { num: '6+',  label: 'Months Experience', color: 'var(--p)' },
+  { num: '1',   label: 'Year Experience',   color: 'var(--p)' },
   { num: '3',   label: 'Live Projects',      color: 'var(--b)' },
   { num: '20+', label: 'Technologies',       color: 'var(--c)' },
   { num: '∞',   label: 'Lines of Code',      color: 'var(--g)' },
@@ -25,9 +25,9 @@ const INFO = [
   },
   {
     label: 'Status',
-    val: 'Open to work & internships',
-    icon: '✅',
-    live: true,
+    val: 'Currently at Aimfortech LLP',
+    icon: '🏢',
+    live: false,
   },
 ]
 
@@ -109,7 +109,7 @@ const AboutSection = memo(function AboutSection() {
               {/* bio */}
               <p style={{ color:'var(--text)', lineHeight:1.85, marginBottom:'1.75rem', fontSize:'0.98rem' }}>
                 Passionate Full Stack Developer and App Developer with{' '}
-                <strong style={{ color:'var(--head)' }}>6 months of internship experience</strong>, focused on
+                <strong style={{ color:'var(--head)' }}>1 year of experience</strong>, focused on
                 building scalable and modern applications. I love turning complex problems into clean,
                 beautiful solutions — whether it's a luxury e-commerce store or a logistics platform.
               </p>

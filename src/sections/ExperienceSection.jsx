@@ -6,6 +6,16 @@ gsap.registerPlugin(ScrollTrigger)
 
 const EXP = [
   {
+    role:     'Full Stack Developer',
+    company:  'Aimfortech LLP',
+    period:   'Mar 2025 – Present',
+    duration: '1 Year+',
+    type:     'Full-time',
+    color:    '#3b82f6',
+    summary:  'Developing and maintaining full-stack web applications using modern technologies. Focusing on building scalable, high-performance solutions and improving user experiences.',
+    projects: [],
+  },
+  {
     role:     'Full Stack Developer Intern',
     company:  'Tech Internship Program',
     period:   'Oct 2024 – Mar 2025',
